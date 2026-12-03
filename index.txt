@@ -1,0 +1,6 @@
+
+Welcome to my first Git practical.
+
+This is my first Git repository.
+I am learning basic Git operations.
+Git helps us track changes in files.
